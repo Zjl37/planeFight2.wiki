@@ -1,3 +1,5 @@
+English | [简体中文](https://github.com/Zjl37/planeFight2/wiki/%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D)
+
 ## Gamerules
 
 PlaneFight is a two-player turn-based mini-game. The game deals with certain pixel pattern called "plane" and its goal is to determine the position of all the other player's planes and destroy them.
