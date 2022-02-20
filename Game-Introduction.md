@@ -41,6 +41,6 @@ A plane is destroyed if its head is hit. A player who first destroy all three pl
 
 The game was originally invented by students of _Wenzhou Experimental Middle School, Zhejiang_, as a pen-and-paper game, and is honored as one of "the three cultural treasures of game of WEMS".
 
-Although I'm not a student of that school, I'm glad to witness its spread. Thus I decided to make my own contribution with my programming skills. That's the birth of project planeFight2.   
+Although I'm not a student of that school, I'm glad to witness its spread. Thus I decided to make my own contribution with my programming skills. That's the birth of project planeFight1.   
 
 It was some time later that I discovered the open source world. Before I was to put it on GitHub, I found the code so messy that I decided to rewrite it, so the first release on GitHub is 2.0. To me 2.0 means great changes in the source code, while to all my friends it stands for the great change in the way of playing.
